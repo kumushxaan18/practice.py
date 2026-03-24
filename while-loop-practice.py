@@ -25,3 +25,6 @@
 #         print("sizga 10 000 so`m")
 #     else:
 #         print("sizga bepul")
+
+
+
